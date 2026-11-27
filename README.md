@@ -74,5 +74,7 @@ knn_data/           # Labeled training images: daytime/ and nighttime/
 
 Built with Trenton Pham for **DSC 20: Programming and Basic Data Structures for Data Science** at UC San Diego. The original repository is [trenton-pham/KNN-Image-Classifier](https://github.com/trenton-pham/KNN-Image-Classifier).
 
-- **Kevin Sears**: *[your contributions here]*
-- **Trenton Pham**: *[Trenton's contributions here]*
+- **Kevin Sears**
+- **Trenton Pham**:
+
+Trenton Pham and I pair-programmed the entire project, designing and writing every class and method together: the RGBImage class, the image processing class hierarchy, all six filters, and the KNN classifier.
